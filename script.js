@@ -1,6 +1,15 @@
 
 document.addEventListener("DOMContentLoaded", () => {
   const formulario = document.getElementById("formulario");
+  const campoMensaje = document.getElementById("mensaje");
+
+  // Detectar si viene un producto seleccionado desde promociones.html
+  const parametros = new URLSearchParams(window.location.search);
+  const productoElegido = parametros.get("producto");
+
+  if (productoElegido && campoMensaje) {
+    campoMensaje.value = `¡Hola Mokani! Me gustaría pedir: ${productoElegido}.`;
+  }
 
   if (!formulario) {
     return;
