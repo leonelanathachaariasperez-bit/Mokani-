@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mokani | Contacto</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <img class="logo" src="FOTOS/logo.png" alt="Logo Mokani" />
+
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="productos.html">Productos</a>
+        <a href="promociones.html">Promociones</a>
+        <a class="activo" href="contacto.html">Contacto</a>
+      </nav>
+    </header>
+
+    <main class="seccion">
+      <div class="contenido-dos">
+        <div class="info-contacto">
+          <h1 class="titulo" style="text-align: left">Contáctanos</h1>
+
+          <p>Estamos felices de escucharte</p>
+          <p>☎ +593 99 123 4567</p>
+          <p>✉ mokani.ec@gmail.com</p>
+          <p>📍 Guayaquil, Ecuador</p>
+          <p>◎ @mokani.ec</p>
+
+          <h3 class="script">¡Tu opinión nos importa!</h3>
+
+          <img
+            class="imagen-contacto"
+            src="FOTOS/contacto.png"
+            alt="Café de pasar y maní quebrado de Mokani"
+          />
+        </div>
+
+        <form class="panel" id="formulario">
+          <h2>Envíanos un mensaje</h2>
+
+          <label for="nombre">Nombre</label>
+          <input
+            id="nombre"
+            name="nombre"
+            type="text"
+            placeholder="Nombre"
+            required
+          />
+
+          <label for="correo">Correo electrónico</label>
+          <input
+            id="correo"
+            name="correo"
+            type="email"
+            placeholder="Correo electrónico"
+            required
+          />
+
+          <label for="mensaje">Mensaje</label>
+          <textarea
+            id="mensaje"
+            name="mensaje"
+            placeholder="Mensaje"
+            required
+          ></textarea>
+
+          <button class="boton" type="submit">Enviar ➤</button>
+          <p id="respuesta" class="notice"></p>
+        </form>
+      </div>
+    </main>
+
+    <footer class="pie-pagina">
+      <div class="redes-sociales">
+        <a
+          href="https://www.instagram.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.5" cy="6.5" r="1" class="punto" />
+          </svg>
+        </a>
+
+        <a
+          href="https://www.facebook.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Facebook"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M14 21v-8h3l.5-4H14V7c0-1.2.4-2 2-2h2V1.5C17.3 1.3 16.3 1 15 1c-3.3 0-5 2-5 5.5V9H7v4h3v8z"
+              class="relleno"
+            />
+          </svg>
+        </a>
+
+        <a
+          href="https://www.tiktok.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="TikTok"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M14 3v11.2a4.2 4.2 0 1 1-3-4V7a7.5 7.5 0 1 0 7 7.2V9.5a9 9 0 0 0 4 1.1V7.5A6 6 0 0 1 16 3z"
+              class="relleno"
+            />
+          </svg>
+        </a>
+      </div>
+
+      <div class="pie-centro">
+        <a href="index.html">Mokani</a>
+        <span>Dos sabores, un mismo encanto ♡</span>
+      </div>
+
+      <div class="pie-decoracion" aria-hidden="true">❧</div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
